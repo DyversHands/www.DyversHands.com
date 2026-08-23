@@ -5,13 +5,13 @@ author_profile: false
 title: "A Polite Fiction: In Confidence"
 description: "A Polite Fiction: In Confidence is a GM-less story game of masks, whispers, and one poisoned pen. Three to four storytellers at a Grand Hotel, one evening, and a whisper that one of the circle holds the Poison Pen."
 hide_description: true
-image: /assets/images/games/auspice/auspice_og_1200_630.jpg
+image: /assets/images/games/auspice/in_confidence_og_1200_630.jpg
 header:
   overlay_image: /assets/images/games/auspice/in_confidence_banner_1280_360.jpg
   overlay_filter: "0.1"
   overlay_color: "#481E5F"
   show_overlay_excerpt: false
-  og_image: /assets/images/games/auspice/auspice_og_1200_630.jpg
+  og_image: /assets/images/games/auspice/in_confidence_og_1200_630.jpg
 classes:
   - wide
 permalink: /games/Auspice/InConfidence/
