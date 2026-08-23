@@ -7,8 +7,9 @@ description: "A Polite Fiction: In Confidence is a GM-less story game of masks, 
 hide_description: true
 image: /assets/images/games/auspice/auspice_og_1200_630.jpg
 header:
-  overlay_color: "#481E5F"
+  overlay_image: /assets/images/games/auspice/in_confidence_banner_1280_360.jpg
   overlay_filter: "0.1"
+  overlay_color: "#481E5F"
   show_overlay_excerpt: false
   og_image: /assets/images/games/auspice/auspice_og_1200_630.jpg
 classes:
@@ -28,6 +29,15 @@ redirect_from:
   - /Auspice/InConfidence
   - /Auspice/InConfidence/
 ---
+
+<style>
+/* The banner carries the mark-and-title lockup, so suppress the theme's hero
+   title (kept in the DOM for SEO and screen readers) and size the hero band to
+   the full 1280x360 banner so its composition is not cover-cropped. */
+.page__hero--overlay{ padding-top:0 !important; padding-bottom:0 !important; min-height:0 !important; aspect-ratio:1280 / 360; }
+.page__hero--overlay .page__title,
+.page__hero .page__title{ position:absolute !important; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0; }
+</style>
 
 _**A Polite Fiction: In Confidence** is a GM-less story game of masks, whispers, and one poisoned pen: a circle of friends at the Grand Hotel, and a whisper that one among them holds the Poison Pen. An **Auspice** story game for three to four storytellers, told in a single evening._
 
@@ -59,6 +69,6 @@ Every Auspice deck carries a safety card adapted from John Stavropoulos' X-Card,
 
 Written & Designed by Christopher Allen <ChristopherA@DyversHands.com>
 
-In the lineage of Alex Roberts' *For the Queen*. Safety tools adapted from the X-Card by John Stavropoulos.
+In the lineage of Alex Roberts' *For the Queen*. Safety tools adapted from the X-Card by John Stavropoulos. Banner photograph by Joseph Royer on Unsplash.
 
 ©2026 by Dyvers Hands Productions, LLC. All text licensed CC-BY, v0.4 2026-08. A Polite Fiction™, Auspice™, and Dyvers Hands™ are trademarks of Dyvers Hands Productions, LLC.
