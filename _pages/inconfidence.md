@@ -28,6 +28,13 @@ redirect_from:
   - /games/inconfidence/
   - /Auspice/InConfidence
   - /Auspice/InConfidence/
+in_confidence_editions:
+  - title: "Print and Play"
+    excerpt: "The whole deck as a PDF, ready to print at home, with the rules one-pager beside it. Free, or name a fair price."
+    btn_class: "btn--success"
+    buttons:
+      - url: "https://downloads.dyvershands.com/l/InConfidence"
+        btn_label: "Get it on Gumroad"
 ---
 
 <style>
@@ -37,7 +44,17 @@ redirect_from:
 .page__hero--overlay{ padding-top:0 !important; padding-bottom:0 !important; min-height:0 !important; aspect-ratio:1280 / 360; }
 .page__hero--overlay .page__title,
 .page__hero .page__title{ position:absolute !important; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0; }
+
+/* The Get section's feature_row carries no teaser image. The theme lays an
+   untyped .feature__item out as one cell of a three-across grid (width:32.2%),
+   which squeezes a single edition and its buttons into a third of the row and
+   wraps the label. Give this one the full width instead, as The Launch's page
+   does. */
+.feature__wrapper .feature__item{ float:none; width:100%; margin-inline-start:0; }
+.feature__wrapper .feature__item .archive__item-body{ padding-inline:0; }
 </style>
+
+![A Polite Fiction: In Confidence, an Auspice story game](/assets/images/games/auspice/in_confidence_og_1200_630.jpg){: style="float:right; padding:16px; max-width:360px"}
 
 _**A Polite Fiction: In Confidence** is a GM-less story game of masks, whispers, and one poisoned pen: a circle of friends at the Grand Hotel, and a whisper that one among them holds the Poison Pen. An **Auspice** story game for three to four storytellers, told in a single evening._
 
@@ -53,9 +70,13 @@ When the season closes, the masks come down at the Unmasking and the circle sett
 
 Every Auspice deck carries a safety card adapted from John Stavropoulos' X-Card, agreed at setup and kept within everyone's reach. Any storyteller may set a card aside and draw another, or pass a prompt along instead of answering it. The pressure in this one is entirely social: slander and reputation ruin, betrayal of confidence, social exclusion, and suspicion among friends. There is no violence and no horror in it.
 
-## Coming Soon
+## Get In Confidence
 
-*In Confidence* is not on the shops yet. The ashcan alpha is printed and going to tables now, and the Print-and-Play edition follows. If you want to hear when it lands, [join the mailing list](/Subscribe).
+The whole deck as a print-and-play PDF: 70 cards across seven Avery ten-up sheets, with the rules one-pager beside it. Print it, punch it out, and a season fits in an evening.
+
+{% include feature_row id="in_confidence_editions" %}
+
+This is an ashcan alpha, out early on purpose. The deck carries an Alpha Test card asking what your table found, and [the mailing list](/Subscribe) is where the next edition gets announced.
 
 ## About This Edition
 
