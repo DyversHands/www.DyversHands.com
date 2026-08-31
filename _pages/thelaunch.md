@@ -78,7 +78,7 @@ Those truths, weighed one at a time, are the signs the crew reads for what is co
 
 ## Get The Launch
 
-Both shops carry the same PDF, with the full rundown: how each act resolves, a taste of the prompts, and the way a hard act carries its wreckage forward instead of ending.
+Both shops carry the same PDF: the full deck, the prompts, and everything the table needs for one evening.
 
 {% include feature_row id="the_launch_editions" %}
 
