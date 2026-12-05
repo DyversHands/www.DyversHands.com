@@ -87,6 +87,8 @@ More Auspice games are on the way:
 
 **The Long Watch.** A story game of the long vigil at a threshold, the watch that keeps it, and the night it finally stirs.
 
+**[Steampunk Oz: The Unscheduled Stop](/games/Auspice/TheUnscheduledStop/).** A story game of a found family of young makers in a small town in Oz, and the runaway princess they take in.
+
 ## Latest News about Auspice
 
 {% include post_archive.html tag="Auspice" empty="Design notes and announcements for the Auspice line are on the way. Check back soon." %}
