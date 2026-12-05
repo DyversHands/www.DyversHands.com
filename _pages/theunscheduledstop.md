@@ -49,6 +49,6 @@ Over one evening you decide what she learns among you, what hiding her costs, an
 
 The world of this game draws on the *Steampunk Oz* bibles by Kenneth Hite and Mari Ness (see [Steampunk Oz](/SteampunkOz/)).
 
-Alpha testers: Charles Picard, Deanna Zibello, Xander Picard.
+Alpha testers: Charles Picard, Deanna Zibello, Xander Picard; and at East Bay Story Games, Jerry McCoy, Gene Mocsy, David McGrath, Jeremy Mailen, Juliana Mailen.
 
 Copy editor: Maire Farrington.
