@@ -17,6 +17,9 @@ title: "Dyvers Hands Productions"
 email: team@dyvershands.com
 description: "Dyvers Hands Productions makes collaborative, game-master-free storytelling games, from the Auspice story-game line to the Tableau system."
 project: "Dyvers Hands Productions"
+# The site's canonical origin. Redirect stubs, canonical links and social-card
+# URLs are built from it; left unset, they fall back to http://.
+url: "https://www.dyvershands.com"
 minimal_mistakes_skin: dark
 search: true
 github_username:  DyversHands
