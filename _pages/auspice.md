@@ -28,6 +28,31 @@ redirect_from:
   - /auspiceGames
   - /games/auspice/
   - /games/auspice
+  # Short game links the decks print, until each game has a page of its own
+  - /TheBequest
+  - /TheBequest/
+  - /thebequest
+  - /thebequest/
+  - /Thebequest
+  - /Thebequest/
+  - /TheHollowSeason
+  - /TheHollowSeason/
+  - /thehollowseason
+  - /thehollowseason/
+  - /Thehollowseason
+  - /Thehollowseason/
+  - /TheLongWatch
+  - /TheLongWatch/
+  - /thelongwatch
+  - /thelongwatch/
+  - /Thelongwatch
+  - /Thelongwatch/
+  - /TheNightDesk
+  - /TheNightDesk/
+  - /thenightdesk
+  - /thenightdesk/
+  - /Thenightdesk
+  - /Thenightdesk/
 the_launch:
   - url: /games/Auspice/TheLaunch/
     image_path: /assets/images/games/auspice/the-launch-game-cover.jpg
