@@ -81,10 +81,6 @@ It is a warm story with weather in it: no villain, both families love her, and t
 
 ## Get The Unscheduled Stop
 
-The PDF is the whole deck, laid out to print at home on Avery business-card sheets, with the rules one-pager. It updates as the deck changes, so the copy you get now becomes the finished game when it is done.
-
-{% include feature_row id="the_unscheduled_stop_editions" %}
-
 A printed deck is coming to Kickstarter in January 2027, a poker-size deck in a tuckbox. Back it at any level and the PDF is yours while the campaign is still running. If you'd like to hear when it opens, [join the mailing list](/Subscribe).
 
 ## About This Edition
