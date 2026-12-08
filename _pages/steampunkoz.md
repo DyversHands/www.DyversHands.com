@@ -42,6 +42,10 @@ This is the story you remember, of a courageous, kind-hearted girl who came to a
 
 In Steampunk Oz, Dorothy has become an inventor, an airship pilot, and an advisor to Ozma. She is still recognizable by her blue-and-white checkered gingham work shirt, worn under her overalls or welding vest. Her friends the Scarecrow, Nick Chopper, and the Lion are revealed as the scientific experiments and constructs that are possible only in Steampunk Oz. Ozma is the youngest descendant of Lurline's fairy folk, whose true origin lies not in fairy tales but beyond the realm entirely. The new Golden Railroad links the sprawling country together, a fleet of airships flies above, and crackling electricity sizzles in every home. It is Oz as we remember it, burnished and made anew for the Steampunk Era.
 
+<a href="/assets/images/pages/steampunkoz_map_3200.jpg"><img src="/assets/images/pages/steampunkoz_map_1600.jpg" alt="Map of the Steampunk Land of Oz: the Emerald City at the centre, Gillikin Country to the north, Munchkin Country to the east, Quadling Country to the south and Winkie Country to the west, ringed by mountains, with the Deadly Desert, the Impassable Desert, the Shifting Sands and the Great Sandy Waste beyond." style="width:100%; display:block;"></a>
+
+*The Steampunk Land of Oz*, map by Chloe Bolland. Select the map for a larger view.
+
 ## The Historians of Oz
 
 Baum was not the only one to set down the history of Oz, and not the last to get it wrong. Two later accounts are the foundation of this world: the *Steampunk Oz* plot bible by Kenneth Hite (2010 and 2011, with contributions from Mari Ness), and *The Steampunk Land of Oz* by Mari Ness (2010). Like every historian of Oz, each wrote from a point of view, and where the two disagree, either may be the one in error. (Possibly both. Ask a Winkie and you'll get a third answer.)
