@@ -75,6 +75,8 @@ There is no game master. Three to five storytellers each take a Face, one of the
 
 The evening is four small decks, drawn in order: the Shop, the Guest, the Lie, and the Asking. Drawing is the only clock, and an act ends when its Scene card surfaces. Along the way the family keeps asking which way Rose is leaning: toward the HEARTH, where she stays in this town, this shop, at this table; the COACH, back to the Emerald City and her grandmother's workshop; or the RAILS, further on, to a new town and a name she picks herself. At the Platform, the last card of the last deck, the table has to say in one sentence where she belongs. If you can't, the Yellow Trick Train takes her.
 
+Every card you answer is a sign the family reads for which way she is leaning, and for whether they can bear to let her go where it points. Reading those signs is the small augury the line takes its name from.
+
 ![The Princess Rose Gale card. It reads: "Not until the Unscheduled Stop is played. Princess Rose Gale. Dorothy's granddaughter, raised in Ozma's court to a princess's schedule. She was bored by every minute of it except the ones in her grandmother's workshop. Ruby-lensed goggles she was not supposed to take; grease under short nails. No one at our table plays her: all of us author her, and what is spoken becomes true. Where she belongs is the last thing this game decides, and everyone speaks a piece of it."](/assets/images/games/auspice/the_unscheduled_stop_card_princess-rose-gale.jpg){: style="max-width:360px"}
 
 It is a warm story with weather in it: no villain, both families love her, and the hunt is dutiful and worried, never wicked. It is written for tables that include younger players, and the X-Card is always live even so.
@@ -85,14 +87,24 @@ A printed deck is coming to Kickstarter in January 2027, a poker-size deck in a 
 
 ## About This Edition
 
-*The Unscheduled Stop* is an **ashcan alpha** (v0.4, 2026-12), still in playtest: a rough, early edition, text only apart from its cover, let out so tables can play it and tell me where it needs work. It is in the lineage of Alex Roberts' *For the Queen*. All text is licensed CC-BY.
+*The Unscheduled Stop* is an **ashcan alpha** (v0.4, 2026-12), still in playtest: a rough, early edition, text only apart from its cover, let out so tables can play it and tell me where it needs work. If you play it at a table I'm not sitting at, write to me at <ChristopherA@DyversHands.com>: tell me where Rose ended up, and where the game held and where it broke. It is a Print-and-Play PDF, 80 cards across eight Avery ten-up sheets. All text is licensed CC-BY.
+
+## Design Notes
+
+{% include post_archive.html tag="The Unscheduled Stop" empty="Design notes are on the way." %}
 
 ## Credits
+
+Written & Designed by Christopher Allen <ChristopherA@DyversHands.com>
+
+Cover illustration and logo by Dan Cooney. Copy editor: Maire Farrington.
+
+In the lineage of Alex Roberts' *For the Queen*. Safety tools adapted from the X-Card by John Stavropoulos. Oz as imagined by L. Frank Baum, in the public domain.
 
 The world of this game draws on the *Steampunk Oz* bibles by Kenneth Hite and Mari Ness (see [Steampunk Oz](/SteampunkOz/)).
 
 Alpha testers: Charles Picard, Deanna Zibello, Xander Picard; and at East Bay Story Games, Jerry McCoy, Gene Mocsy, David McGrath, Jeremy Mailen, Juliana Mailen.
 
-Cover illustration and logo: Dan Cooney.
+©2026 Dyvers Hands Productions, LLC. Text as a Free Cultural Work under a [Creative Commons Attribution (CC-BY) 4.0](https://creativecommons.org/licenses/by/4.0/) license. Illustrations and logo ©2026, all rights reserved.
 
-Copy editor: Maire Farrington.
+Steampunk Oz™, Dyvers Hands™ and Auspice™ are trademarks of Dyvers Hands Productions, LLC.
