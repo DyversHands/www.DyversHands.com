@@ -28,13 +28,6 @@ redirect_from:
   - /games/inconfidence/
   - /Auspice/InConfidence
   - /Auspice/InConfidence/
-in_confidence_editions:
-  - title: "Print and Play"
-    excerpt: "The whole deck as a PDF, ready to print at home, with the rules one-pager beside it. Free, or name a fair price."
-    btn_class: "btn--success"
-    buttons:
-      - url: "https://downloads.dyvershands.com/l/InConfidence"
-        btn_label: "Get it on Gumroad"
 ---
 
 <style>
@@ -44,14 +37,6 @@ in_confidence_editions:
 .page__hero--overlay{ padding-top:0 !important; padding-bottom:0 !important; min-height:0 !important; aspect-ratio:1280 / 360; }
 .page__hero--overlay .page__title,
 .page__hero .page__title{ position:absolute !important; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0; }
-
-/* The Get section's feature_row carries no teaser image. The theme lays an
-   untyped .feature__item out as one cell of a three-across grid (width:32.2%),
-   which squeezes a single edition and its buttons into a third of the row and
-   wraps the label. Give this one the full width instead, as The Launch's page
-   does. */
-.feature__wrapper .feature__item{ float:none; width:100%; margin-inline-start:0; }
-.feature__wrapper .feature__item .archive__item-body{ padding-inline:0; }
 </style>
 
 ![A Polite Fiction: In Confidence, an Auspice story game](/assets/images/games/auspice/in_confidence_og_1200_630.jpg){: style="float:right; padding:16px; max-width:360px"}
@@ -72,15 +57,11 @@ Every Auspice deck carries a safety card adapted from John Stavropoulos' X-Card,
 
 ## Get In Confidence
 
-The whole deck as a print-and-play PDF: 70 cards across seven Avery ten-up sheets, with the rules one-pager beside it. Print it, punch it out, and a season fits in an evening.
-
-{% include feature_row id="in_confidence_editions" %}
-
-This is an ashcan alpha, out early on purpose. The deck carries an Alpha Test card asking what your table found, and [the mailing list](/Subscribe) is where the next edition gets announced.
+*In Confidence* is not out yet. It is still an ashcan alpha in playtesting, and [the mailing list](/Subscribe) is where its release gets announced.
 
 ## About This Edition
 
-*A Polite Fiction: In Confidence* is an **ashcan alpha** (v0.4, 2026-08): a rough, early edition let out before the art and the polish are anywhere near done, so tables can play it and tell me where it needs work. It is 70 cards across seven Avery ten-up sheets, text only by design, which is why the circle and its hotel can be a Regency salon, a gilded spa, or a 1920s medical convention without changing a card. All text is licensed CC-BY.
+*A Polite Fiction: In Confidence* is an **ashcan alpha** (v0.4, 2026-08): a rough, early edition, played at tables before the art and the polish are anywhere near done so they can tell me where it needs work. It is 70 cards across seven Avery ten-up sheets, text only by design, which is why the circle and its hotel can be a Regency salon, a gilded spa, or a 1920s medical convention without changing a card. All text is licensed CC-BY.
 
 ## Design Notes
 
