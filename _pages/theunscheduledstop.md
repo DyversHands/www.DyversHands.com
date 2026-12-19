@@ -83,7 +83,7 @@ It is a warm story with weather in it: no villain, both families love her, and t
 
 ## Get The Unscheduled Stop
 
-A printed deck is coming to Kickstarter on Friday 15 January 2027, a poker-size deck in a tuckbox. Back it at any level and the PDF is yours while the campaign is still running. The campaign's page is up now: [click "Notify me on launch" there](https://www.kickstarter.com/projects/christophera/steampunk-oz-the-unscheduled-stop?ref=42sj1b) and Kickstarter will tell you the day it opens.
+A printed deck is coming to Kickstarter on Friday 15 January 2027, a poker-size deck in a tuckbox. Back it at any level and the PDF is yours while the campaign is still running. The campaign's page is up now: [click "Notify me on launch" there](https://www.kickstarter.com/projects/christophera/steampunk-oz-the-unscheduled-stop?ref=42sj1b) and Kickstarter will email you when it opens.
 
 ## About This Edition
 
