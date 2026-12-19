@@ -58,7 +58,7 @@ If you are a professional creator (a short-story writer, a novelist, an artist, 
 
 ## Steampunk Oz Titles
 
-**[The Unscheduled Stop](/games/Auspice/TheUnscheduledStop/).** A story game of a found family of young makers, a runaway princess, and the season she hides among them. The first Steampunk Oz release, now in playtest as part of the **[Auspice](/games/Auspice/)** line of story games, and coming to Kickstarter on Friday 15 January 2027: [its pre-launch page](https://www.kickstarter.com/projects/christophera/steampunk-oz-the-unscheduled-stop) will tell you the day it opens.
+**[The Unscheduled Stop](/games/Auspice/TheUnscheduledStop/).** A story game of a found family of young makers, a runaway princess, and the season she hides among them. The first Steampunk Oz release, now in playtest as part of the **[Auspice](/games/Auspice/)** line of story games, and coming to Kickstarter on Friday 15 January 2027: [its pre-launch page](https://www.kickstarter.com/projects/christophera/steampunk-oz-the-unscheduled-stop?ref=42sj1b) will tell you the day it opens.
 
 More are on the way.
 
