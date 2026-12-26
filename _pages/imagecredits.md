@@ -252,6 +252,12 @@ All the images used in our games or on this website have been either permissivel
 
 * [Steampunk Oz](/SteampunkOz) map: *The Steampunk Land of Oz* by [Chloe Bolland](https://chloethecartographer.com/), ©2022 Christopher Allen, all rights reserved.
 
+* [The Launch](/TheLaunch) banner and cover: [Photo](/assets/images/originals/todd-trapani-vS54KomBEJU-unsplash.jpg) by Todd Trapani on [Unsplash](https://unsplash.com/photos/vS54KomBEJU), free to use, no attribution or permission required under Unsplash license.
+
+* [A Polite Fiction: In Confidence](/InConfidence) banner: [Photo](/assets/images/originals/joseph-royer-Pjvs2_yGAUs-unsplash.jpg) by Joseph Royer on [Unsplash](https://unsplash.com/photos/Pjvs2_yGAUs), retouched, free to use, no attribution or permission required under Unsplash license.
+
+* [The Power of the Prompt](/design-notes/The-Power-of-the-Prompt/) image: [Photo](/assets/images/originals/lexie-janney-q_xMu61sntM-unsplash.jpg) of a hand holding a blank card by Lexie Janney on [Unsplash](https://unsplash.com/photos/q_xMu61sntM), with a prompt from *In Confidence* added, free to use, no attribution or permission required under Unsplash license.
+
 * [Tableau](/Tableau) & [Tableau: Twilight Road](/TwilightRoad) banners: [Photo](/assets/images/originals/colorado-1308555.jpg) *Colorado Sunset Twilight Dusk* by David Mark on [Pixabay](https://pixabay.com/photos/colorado-sunset-twilight-dusk-1308555/), free to use or modify, no attribution or permission required under [Pixabay license](https://pixabay.com/service/terms/).
 
 * [Tableau: Improv](/Improv) banner: [Photo](/assets/images/originals/denise-jans-dPeMksg59lA-unsplash.jpg) *Schouwburg Ogterop Meppel - beautiful theatre in the netherlands* by Denise Jans on [Unsplash](https://unsplash.com/photos/dPeMksg59lA), free to use, no attribution or permission required under Unsplash license.
