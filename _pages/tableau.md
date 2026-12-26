@@ -28,6 +28,13 @@ redirect_from:
   - /tableauGames
   - /games/tableau/
   - /games/tableau
+  # The 2023 campaign page, retired; its addresses come here
+  - /games/tableau-hold/
+  - /games/tableau-hold
+  - /Tableau-Hold/
+  - /Tableau-Hold
+  - /tableau-hold/
+  - /tableau-hold
 tableau_accelerated:
   - url: https://downloads.dyvershands.com/l/TableauAccelerated
     image_path: /assets/images/games/tableau/tableaucoreaccelerated/TableauCoreAccelerated_SmallCard_00_Cover.jpg
