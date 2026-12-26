@@ -156,7 +156,7 @@ gallery_gate_watch_2023:
     alt: "Tableau Inspiration 00023 - Gate Leaves Country Fence"
     title: "Image **Gate Leaves Country Fence** by Richard Woollett from [Pixabay](https://pixabay.com/photos/gate-leaves-fence-country-entrance-396701/). Free to use or modify, no attribution or permission required under Pixabay license."
 gallery_twilight_road_2023:
-  - url: /assets/images/originals/arm-asphalt-blur-close-up-400536
+  - url: /assets/images/originals/arm-asphalt-blur-close-up-400536.jpg
     image_path: /assets/images/credit_thumbs/tableau_inspiration_125_175_00024.jpg
     alt: "Tableau Inspiration 00024 - Arm Asphalt Blur Close Up"
     title: "By *Arm Asphalt Blur Close Up* on [Pexels](https://www.pexels.com/photo/arm-asphalt-blur-close-up-400536/), under Pexels license. (retrieved 2019, no longer on Pexels in 2023), now *Nature Grass People Hands* by StockSnap on [Pixabay](https://pixabay.com/photos/nature-grass-people-hands-thumbs-2569232/), free to use or modify, no attribution or permission required under Pexel’s Legal Simplicity license."
@@ -247,6 +247,10 @@ All the images used in our games or on this website have been either permissivel
 * [About](/About) banner: [Photo](/assets/images/originals/kevin-delvecchio-7noZJ_4nhU8-unsplash.jpg) *Sunset Family* by Kevin Delvecchio on [Unsplash](https://unsplash.com/photos/7noZJ_4nhU8), free to use, no attribution or permission required under Unsplash license.
 
 * [Subscribe](/Subscribe) banner: background blueprint image by ElasticComputeFarm from [Pixabay](https://pixabay.com/); letters taken from various public domain museum sources.
+
+* [Steampunk Oz: The Unscheduled Stop](/UnscheduledStop) banner and cover: illustration and Steampunk Oz logo by Dan Cooney, ©2026 Dyvers Hands Productions, LLC, all rights reserved.
+
+* [Steampunk Oz](/SteampunkOz) map: *The Steampunk Land of Oz* by [Chloe Bolland](https://chloethecartographer.com/), ©2026 Dyvers Hands Productions, LLC, all rights reserved.
 
 * [Tableau](/Tableau) & [Tableau: Twilight Road](/TwilightRoad) banners: [Photo](/assets/images/originals/colorado-1308555.jpg) *Colorado Sunset Twilight Dusk* by David Mark on [Pixabay](https://pixabay.com/photos/colorado-sunset-twilight-dusk-1308555/), free to use or modify, no attribution or permission required under [Pixabay license](https://pixabay.com/service/terms/).
 
