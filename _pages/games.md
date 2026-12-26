@@ -67,6 +67,8 @@ gallery-storysets:
 
 ## ***Auspice:*** **Storytelling, One Question at a Time**
 
+{% include auspice_news.md %}
+
 ***Auspice*** is a line of GM-less story games told through a deck of prompts, answered one question at a time. There is no game master and almost nothing to learn: draw a card, answer the question it asks, and a whole story builds itself at the table. The line debuts with ***The Launch***.
 
 [Read More about ***Auspice***…](/games/Auspice/){: .btn .btn--inverse}
