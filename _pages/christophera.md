@@ -29,7 +29,7 @@ I have been a fan and supporter of games (especially roleplaying games) for deca
 
 ### Computer Games
 
-Professionally, I've done considerable work in the computer game industry: I was the lead designer for [Castle Marrach](https://www.skotos.net/games/marrach/) and Lovecraft Country online games and producer for mobile adaptions of several strategy games by [Reiner Knizia](https://en.wikipedia.org/wiki/Reiner_Knizia) and [Michael Schacht](https://en.wikipedia.org/wiki/Michael_Schacht).
+Professionally, I've done considerable work in the computer game industry: I was the lead designer for [Castle Marrach](https://www.marrach.com/) and Lovecraft Country online games and producer for mobile adaptions of several strategy games by [Reiner Knizia](https://en.wikipedia.org/wiki/Reiner_Knizia) and [Michael Schacht](https://en.wikipedia.org/wiki/Michael_Schacht).
 
 ### Tabletop Games
 
@@ -37,7 +37,7 @@ In the tabletop games industry, I produced [Chaosium's](https://www.chaosium.com
 
 ## Recent Projects
 
-Recently, I have been doing more personal projects, directly creating releases for the tabletop industry: I co-authored with [Shannon Appelcline](https://www.amazon.com/Shannon-Appelcline/e/B001HCVL7I) "[Meeples Together: How and Why Cooperative Board Games Work](https://www.kickstarter.com/projects/christophera/meeples-together)" published by [Gameplaywright](https://gameplaywright.net/) with a successful Kickstarter in 2018, a successful "Quickstarter" in 2019 for the original [Gate Watch](/Games/GateWatch/), and a [2023 Kickstarter](https://www.kickstarter.com/projects/christophera/tableau-twilight-road-and-gate-watch-playsets-quickstarter) for the first two [Tableau Games](/Games/Tableau/), my cooperative storytelling card game system.
+Recently, I have been doing more personal projects, directly creating releases for the tabletop industry: I co-authored with [Shannon Appelcline](https://www.amazon.com/Shannon-Appelcline/e/B001HCVL7I) "[Meeples Together: How and Why Cooperative Board Games Work](https://www.kickstarter.com/projects/christophera/meeples-together)" published by [Gameplaywright](https://gameplaywright.net/) with a successful Kickstarter in 2018, a successful "Quickstarter" in 2019 for the original [Gate Watch](/games/gatewatch2019/), and a [2023 Kickstarter](https://www.kickstarter.com/projects/christophera/tableau-twilight-road-and-gate-watch-playsets-quickstarter) for the first two [Tableau Games](/games/Tableau/), my cooperative storytelling card game system.
 
 I will be releasing games & media through [Dyvers Hands Productions](/About/). I am also an avid supporter of other game designers on [Kickstarter](https://www.kickstarter.com/) and [Patreon](https://www.patreon.com/).
 
