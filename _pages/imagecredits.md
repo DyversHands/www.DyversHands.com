@@ -250,7 +250,7 @@ All the images used in our games or on this website have been either permissivel
 
 * [Steampunk Oz: The Unscheduled Stop](/UnscheduledStop) banner and cover: illustration and Steampunk Oz logo by Dan Cooney, ©2026 Dyvers Hands Productions, LLC, all rights reserved.
 
-* [Steampunk Oz](/SteampunkOz) map: *The Steampunk Land of Oz* by [Chloe Bolland](https://chloethecartographer.com/), ©2026 Dyvers Hands Productions, LLC, all rights reserved.
+* [Steampunk Oz](/SteampunkOz) map: *The Steampunk Land of Oz* by [Chloe Bolland](https://chloethecartographer.com/), ©2022 Christopher Allen, all rights reserved.
 
 * [Tableau](/Tableau) & [Tableau: Twilight Road](/TwilightRoad) banners: [Photo](/assets/images/originals/colorado-1308555.jpg) *Colorado Sunset Twilight Dusk* by David Mark on [Pixabay](https://pixabay.com/photos/colorado-sunset-twilight-dusk-1308555/), free to use or modify, no attribution or permission required under [Pixabay license](https://pixabay.com/service/terms/).
 
