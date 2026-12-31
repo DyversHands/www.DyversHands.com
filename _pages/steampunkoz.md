@@ -5,7 +5,9 @@ author_profile: false
 title: Steampunk Oz
 description: "Steampunk Oz is the Land of Oz reimagined for the steampunk era: airships, living copper machines, and a secret history L. Frank Baum never told. A shared world for games, fiction, and more from Dyvers Hands."
 hide_description: true
+image: /assets/images/pages/steampunkoz_og_1200_630.jpg
 header:
+  og_image: /assets/images/pages/steampunkoz_og_1200_630.jpg
   overlay_color: "#2E4A2B"
   overlay_filter: "0.25"
   show_overlay_excerpt: false
