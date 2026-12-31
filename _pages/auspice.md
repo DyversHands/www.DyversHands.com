@@ -76,7 +76,7 @@ the_launch:
 
 **Auspice** is a line of GM-less story games you play from a deck of prompts. There is no game master and almost nothing to learn. You draw a card, answer the question it asks, and pass the deck along. From those answers, taken one at a time, a whole story builds itself at the table.
 
-Each Auspice game gives that simple shape a world of its own: a crew leaving a home that can no longer hold them, a family and the thing it hands down, a circle of friends closing ranks around one of their own. Most seat three to five storytellers for a single evening, needing little more than the deck and the people around the table. A good question, honestly answered, becomes a story.
+Each Auspice game gives that simple shape a world of its own: a crew leaving a home that can no longer hold them, a found family hiding a runaway princess, a circle of friends closing ranks around one of their own. Most seat three to five storytellers for a single evening, needing little more than the deck and the people around the table. A good question, honestly answered, becomes a story.
 
 ## The name
 
@@ -88,7 +88,7 @@ The games are not sequels, and they share no setting. What they share is a way o
 
 The way of working is the deck: leading questions, each written so that answering one feeds the world, the characters, and the story at once, with no facilitator and a single evening that builds to an ending the table has earned. Learn one Auspice game and you can sit down to any of them.
 
-The spirit is augury. Each game turns on an act of reading and weighing. A crew reads an uncertain crossing and goes anyway. A family weighs what it has been handed. A circle searches its own for a hidden truth. A watch reads the dark for what stirs. In every one, the storytellers are the augurs, and the story is the omen they read together.
+The spirit is augury. Each game turns on an act of reading and weighing. A crew reads an uncertain crossing and goes anyway. A family of makers watches which way a runaway girl is leaning. A circle searches its own for a hidden truth. In every one, the storytellers are the augurs, and the story is the omen they read together.
 
 Auspice belongs to the family of games built on a deck of questions answered around a table, a way of playing that Alex Roberts opened up with _For the Queen_. Auspice takes that root somewhere of its own, with its own engines, its own worlds, and its own name for what happens when a good question is honestly answered.
 
@@ -106,13 +106,9 @@ Three to five storytellers depending on the game, one evening, no game master. E
 
 More Auspice games are on the way:
 
-**The Bequest.** A story game of a family and the thing it hands down, one generation to the next, and what it asks of the one who carries it.
+**[Steampunk Oz: The Unscheduled Stop](/games/Auspice/TheUnscheduledStop/).** A story game of a found family of young makers in a small town in Oz, and the runaway princess they take in. It opens on [Kickstarter](https://www.kickstarter.com/projects/christophera/steampunk-oz-the-unscheduled-stop?ref=42sj1b) on Friday 15 January 2027.
 
 **[A Polite Fiction: In Confidence](/games/Auspice/InConfidence/).** A story game of masks, whispers, and one poisoned pen: a circle of friends at the Grand Hotel, and a whisper that one among them holds the Poison Pen.
-
-**The Long Watch.** A story game of the long vigil at a threshold, the watch that keeps it, and the night it finally stirs.
-
-**[Steampunk Oz: The Unscheduled Stop](/games/Auspice/TheUnscheduledStop/).** A story game of a found family of young makers in a small town in Oz, and the runaway princess they take in.
 
 ## Latest News about Auspice
 
