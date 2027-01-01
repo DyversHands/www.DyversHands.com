@@ -33,7 +33,7 @@ Professionally, I've done considerable work in the computer game industry: I was
 
 ### Tabletop Games
 
-In the tabletop games industry, I produced [Chaosium's](https://www.chaosium.com/) award-winning [Beyond the Mountains of Madness](https://www.chaosium.com/beyond-the-mountains-of-madness-pdf/) RPG supplement, resurrected [Arkham Horror](https://boardgamegeek.com/boardgame/15987/arkham-horror) cooperative board game before licensing it to [Fantasy Flight Games](https://www.fantasyflightgames.com/) for their bestselling 2nd edition, and I support the tabletop gaming community as the owner/publisher of the popular website [RPG.net](https://www.rpg.net/).
+In the tabletop games industry, I produced [Chaosium's](https://www.chaosium.com/) award-winning [Beyond the Mountains of Madness](https://www.chaosium.com/beyond-the-mountains-of-madness-pdf/) RPG supplement, resurrected [Arkham Horror](https://boardgamegeek.com/boardgame/15987/arkham-horror) cooperative board game before licensing it to [Fantasy Flight Games](https://www.fantasyflightgames.com/) for their bestselling 2nd edition, and I published the community website [RPG.net](https://www.rpg.net/) from 2001 to 2024, where I am now Publisher Emeritus and Community Steward.
 
 ## Recent Projects
 
